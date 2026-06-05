@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+  <!-- Circle background -->
+  <path
+      android:pathData="M36,0C55.882,0 72,16.118 72,36C72,55.882 55.882,72 36,72C16.118,72 0,55.882 0,36C0,16.118 16.118,0 36,0Z"
+      android:fillColor="#6C63FF"/>
+  <!-- Play triangle -->
+  <path
+      android:pathData="M29,22L29,50L52,36Z"
+      android:fillColor="#FFFFFF"/>
+</vector>

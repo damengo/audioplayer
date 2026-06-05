@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "153937089677",
+    "firebase_url": "https://audioplayer-46b0a-default-rtdb.firebaseio.com",
+    "project_id": "audioplayer-46b0a",
+    "storage_bucket": "audioplayer-46b0a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:153937089677:android:22c9a8ebcf4ba53f15fec4",
+        "android_client_info": {
+          "package_name": "com.example.audioplayer_new3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBk-b9ZUPaQMB6481HIVd8PHFA5FQrupas"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#6C63FF</color>
+    <color name="colorAccent">#A89CFF</color>
+    <color name="background">#0F0F1A</color>
+    <color name="surface">#1A1A2E</color>
+    <color name="card_bg">#16213E</color>
+    <color name="white_lt">#B0B0C8</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_secondary">#7C7C9E</color>
+
+    <!-- Song accent colors -->
+    <color name="song1">#6C63FF</color>
+    <color name="song2">#FF6584</color>
+    <color name="song3">#43D9AD</color>
+    <color name="song4">#FF9F43</color>
+
+    <!-- Legacy colors kept for compatibility -->
+    <color name="eurus">#6C63FF</color>
+    <color name="hallos2">#FF6584</color>
+    <color name="capitain">#43D9AD</color>
+    <color name="scatolove">#FF9F43</color>
+    <color name="miguel_sure_thing">#A67C52</color>
+    <color name="jayz_empire_state">#0038A8</color>
+    <color name="icecube_how_we_do">#555555</color>
+</resources>
